@@ -106,24 +106,27 @@ Welcome to the **Car Agency System** project! This **Java-based** implementation
 1. **Clone the repository**:
 
     ```sh
-    git clone https://github.com/abdelrahman-abozarifa04/car-agency-system.git
+    git clone https://github.com/youssef-elsafty/Car-Agency-System.git
     ```
 
 2. **Navigate to the project directory**:
 
     ```sh
-    cd car-agency-system
+    cd Car-Agency-System
     ```
 
-3. **Open the project in your IDE**:
+3. **Compile and run** (JDK 8 or newer):
 
-    - Open IntelliJ IDEA, Eclipse, or your preferred IDE to load the project.
+    ```sh
+    javac -d out car/agency/*.java
+    java -cp out car.agency.CarAgency
+    ```
+
+    You can also open the folder in IntelliJ IDEA or Eclipse and run `CarAgency`.
 
 ### 🏃‍♂️ Usage
 
-1. **Compile the project**: Use your IDE to compile the Java code.
-2. **Run the application**: Execute the compiled Java application.
-3. **Interact with the system**:
+1. **Interact with the system**:
     - Select your role (admin or customer) and use corresponding features.
     - Manage records, view data, and complete transactions.
 
@@ -137,7 +140,7 @@ We welcome contributions! Feel free to fork the repository, make enhancements, a
 
 ## 📜 License
 
-This project is licensed under the **MIT License**. For more details, check the [LICENSE](LICENSE) file.
+This project is licensed under the **MIT License**.
 
 ---
 
