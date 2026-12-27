@@ -2,6 +2,8 @@
 
 # 🚗 Car Agency System
 
+[![build](https://github.com/youssef-elsafty/Car-Agency-System/actions/workflows/build.yml/badge.svg)](https://github.com/youssef-elsafty/Car-Agency-System/actions/workflows/build.yml)
+
 Welcome to the **Car Agency System** project! This **Java-based** implementation utilizes **Object-Oriented Programming (OOP)** principles to simulate a car agency environment. The system effectively handles management tasks for employees, customers, cars, and car accessories, while offering various functionalities to ensure smooth operations and interaction.
 
 ---
